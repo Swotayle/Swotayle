@@ -21,6 +21,10 @@ jobs:
       - name: Compile unsigned Android APK
         shell: pwsh
         run: |
+          $jdk = $env:JAVA_HOME_17_X64
+          if (!$jdk -or !(Test-Path "$jdk/bin/javac.exe")) { throw 'Java 17 is unavailable' }
+          $env:JAVA_HOME = $jdk
+          $env:Path = "$jdk/bin;$env:Path"
           $sdk = $env:ANDROID_HOME
           $manager = Join-Path $sdk 'cmdline-tools/latest/bin/sdkmanager.bat'
           & $manager 'platforms;android-36' 'build-tools;36.0.0'
