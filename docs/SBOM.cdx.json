@@ -1,0 +1,158 @@
+{
+  "components": [
+    {
+      "type": "library",
+      "name": "RemoteViewing",
+      "version": "1.1.0.0",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "c2367100763c4a195913f83ac62fb20ea434f19e18538b97ab1779d60aa1913e"
+        }
+      ],
+      "scope": "required",
+      "purl": "pkg:nuget/RemoteViewing@1.1.0"
+    },
+    {
+      "type": "library",
+      "name": "RemoteViewing.Windows.Forms",
+      "version": "1.0.1.0",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "0ab49a63fa9b4eabad890e99c48edb00822f6cb58439b067501f6361b771ce67"
+        }
+      ],
+      "scope": "required",
+      "purl": "pkg:nuget/RemoteViewing@1.1.0"
+    },
+    {
+      "type": "library",
+      "name": "WindowsInput",
+      "version": "1.0.4.0",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "81110d44256397f0f3c572a20ca94bb4c669e5de89f9348abad263fbd81c54b9"
+        }
+      ],
+      "scope": "required",
+      "purl": "pkg:nuget/InputSimulator@1.0.4"
+    },
+    {
+      "type": "library",
+      "name": "noVNC",
+      "version": "1.6.0",
+      "purl": "pkg:npm/%40novnc/novnc@1.6.0"
+    },
+    {
+      "type": "library",
+      "name": "pako",
+      "version": "1.0.3",
+      "description": "Temel sürüm. noVNC için ES modülü kopyası."
+    },
+    {
+      "type": "application",
+      "name": "FFmpeg Gyan Windows essentials",
+      "version": "9.1",
+      "hashes": [
+        {
+          "content": "ED8F66CB877087A96F5BBB40A2944F0E764F2AD8870D5CB647360D912E62BC07",
+          "alg": "SHA-256"
+        }
+      ],
+      "scope": "optional",
+      "components": [
+        {
+          "version": "61.19.100",
+          "name": "libavutil",
+          "type": "library"
+        },
+        {
+          "version": "63.24.100",
+          "name": "libavcodec",
+          "type": "library"
+        },
+        {
+          "version": "63.16.100",
+          "name": "libavformat",
+          "type": "library"
+        },
+        {
+          "version": "63.5.100",
+          "name": "libavdevice",
+          "type": "library"
+        },
+        {
+          "version": "12.8.100",
+          "name": "libavfilter",
+          "type": "library"
+        },
+        {
+          "version": "10.5.100",
+          "name": "libswscale",
+          "type": "library"
+        },
+        {
+          "version": "7.6.100",
+          "name": "libswresample",
+          "type": "library"
+        }
+      ],
+      "externalReferences": [
+        {
+          "url": "https://www.gyan.dev/ffmpeg/builds/packages/ffmpeg-9.1-essentials_build.zip",
+          "hashes": [
+            {
+              "alg": "SHA-256",
+              "content": "B9BBBB3ACECE000CBEEC994F856649354E52C773807841E78908374B24D658FD"
+            }
+          ],
+          "type": "distribution"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "GPL-3.0-or-later"
+          }
+        }
+      ],
+      "properties": [
+        {
+          "value": "--enable-gpl --enable-version3 --enable-static --disable-w32threads --disable-autodetect --enable-cairo --enable-fontconfig --enable-iconv --enable-gnutls --enable-libxml2 --enable-gmp --enable-bzlib --enable-lzma --enable-zlib --enable-libcurl --enable-libsrt --enable-libssh --enable-libzmq --enable-avisynth --enable-sdl2 --enable-vapoursynth --enable-libwebp --enable-libx264 --enable-libx265 --enable-libxvid --enable-libaom --enable-libopenjpeg --enable-libvpx --enable-mediafoundation --enable-libass --enable-libfreetype --enable-libfribidi --enable-libharfbuzz --enable-libvidstab --enable-libvmaf --enable-libzimg --enable-amf --enable-cuda-llvm --enable-cuvid --enable-dxva2 --enable-d3d11va --enable-d3d12va --enable-ffnvcodec --enable-libvpl --enable-nvdec --enable-nvenc --enable-vaapi --enable-openal --enable-libgme --enable-libopenmpt --enable-libopencore-amrwb --enable-libmp3lame --enable-libtheora --enable-libvo-amrwbenc --enable-libgsm --enable-libopencore-amrnb --enable-libopus --enable-libspeex --enable-libvorbis --enable-librubberband",
+          "name": "swotayle:ffmpeg:build-configuration"
+        },
+        {
+          "value": "External library versions and exact transitive source manifest are unverified. Build options identify enabled features and integrations.",
+          "name": "swotayle:ffmpeg:dependency-versions"
+        }
+      ]
+    },
+    {
+      "type": "application",
+      "name": "Tailscale",
+      "description": "Ayrı kurulur. Sürüm cihazda belirlenir."
+    },
+    {
+      "type": "framework",
+      "name": "Android WebView and MediaCodec",
+      "description": "Android sistem bileşenleri."
+    },
+    {
+      "type": "framework",
+      "name": ".NET Framework and Schannel",
+      "description": "Windows sistem bileşenleri."
+    }
+  ],
+  "specVersion": "1.6",
+  "version": 2,
+  "metadata": {
+    "component": {
+      "type": "application",
+      "name": "Swotayle",
+      "version": "1.0.0-beta"
+    }
+  },
+  "bomFormat": "CycloneDX"
+}

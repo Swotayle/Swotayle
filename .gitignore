@@ -1,0 +1,39 @@
+# Local release draft exclusions
+
+Ignore local IDE state, personal files, keys, emulator state, build outputs, and session logs.
+.idea/
+.vscode/
+.gradle/
+build/
+bin/
+obj/
+*.iml
+*.keystore
+*.jks
+*.p12
+*.pfx
+*.pem
+*.key
+*.pass
+session.log
+panel.lock
+kimlik.bin
+izinler.txt
+local.properties
+.env
+.env.*
+.DS_Store
+Thumbs.db
+
+# Release artifacts and downloaded build tools
+*.idsig
+windows/source/tools/ffmpeg.exe
+dist/Swotayle-Unsigned.apk
+
+
+# Local bundles and logs
+*.apk
+*.aab
+*.exe
+*.log
+dist/

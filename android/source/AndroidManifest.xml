@@ -1,0 +1,23 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="tr.nexremote.desk" android:versionCode="17" android:versionName="FIX-01">
+ <uses-sdk android:minSdkVersion="26" android:targetSdkVersion="36"/>
+ <uses-permission android:name="android.permission.INTERNET"/>
+ <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+ <uses-permission android:name="android.permission.USE_BIOMETRIC"/>
+ <application android:debuggable="false" android:allowBackup="false" android:dataExtractionRules="@xml/privacy_rules" android:usesCleartextTraffic="false" android:label="Swotayle" android:icon="@mipmap/swotayle_icon" android:theme="@style/SwotayleTheme">
+ <activity android:name=".Desk" android:configChanges="orientation|screenSize|keyboardHidden" android:exported="false"/>
+ <activity android:name=".Home" android:exported="true"><intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter></activity>
+ </application></manifest>
+
+
+
+
+
+
+
+
+
+
+
+
+
+

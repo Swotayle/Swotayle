@@ -1,0 +1,10 @@
+<resources>
+ <style name="SwotayleTheme" parent="android:style/Theme.Material.NoActionBar">
+  <item name="android:windowBackground">@color/swotayle_background</item>
+  <item name="android:windowSplashScreenBackground">@color/swotayle_background</item>
+  <item name="android:windowSplashScreenAnimatedIcon">@drawable/swotayle_mark</item>
+  <item name="android:colorAccent">#00D9FF</item>
+  <item name="android:statusBarColor">@color/swotayle_background</item>
+  <item name="android:navigationBarColor">@color/swotayle_background</item>
+ </style>
+</resources>

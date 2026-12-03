@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="770" height="180" viewBox="0 0 770 180">
+ <defs><linearGradient id="signal"><stop stop-color="#008CFF"/><stop offset="1" stop-color="#00D9FF"/></linearGradient></defs>
+ <g transform="translate(0,2) scale(1.62)" fill="none" stroke-linejoin="round">
+  <path stroke="#008CFF" stroke-width="3.5" d="M24 60V35Q24 30 29 30H72Q77 30 77 35V42M26 61H45M39 61L35 69H53"/>
+  <path stroke="#00D9FF" stroke-width="3.5" d="M71 53H83Q87 53 87 57V74Q87 78 83 78H71Q67 78 67 74V57Q67 53 71 53M75 73H79"/>
+  <path stroke="#061B31" stroke-width="14" stroke-linecap="round" d="M66 41C59 34 43 37 43 46C43 57 65 50 65 62C65 73 46 77 38 68"/>
+  <path stroke="url(#signal)" stroke-width="7.5" stroke-linecap="round" d="M66 41C59 34 43 37 43 46C43 57 65 50 65 62C65 73 46 77 38 68"/>
+  <circle cx="81" cy="46" r="4" fill="#22C55E"/>
+ </g>
+ <text x="185" y="109" fill="url(#signal)" font-family="Segoe UI, sans-serif" font-weight="800" font-size="75" letter-spacing="6">SWOTAYLE</text>
+</svg>

@@ -1,0 +1,31 @@
+name: Build and check
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  windows:
+    runs-on: windows-2022
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Scan sources and verify vendored DLLs
+        shell: pwsh
+        run: ./tools/Check-Source.ps1
+      - name: Compile and check Windows
+        shell: pwsh
+        run: |
+          ./windows/source/Derle.ps1 -OutputDirectory build/windows
+          if ((Start-Process ./build/windows/Swotayle-Windows.exe -ArgumentList '--check' -Wait -PassThru -WindowStyle Hidden).ExitCode -ne 0) { throw 'Windows startup check failed' }
+      - name: Compile unsigned Android APK
+        shell: pwsh
+        run: |
+          $sdk = $env:ANDROID_HOME
+          $manager = Join-Path $sdk 'cmdline-tools/latest/bin/sdkmanager.bat'
+          & $manager 'platforms;android-36' 'build-tools;36.0.0'
+          if ($LASTEXITCODE -ne 0) { throw 'Android SDK install failed' }
+          ./android/source/Derle-Imzasiz.ps1 -BuildTools "$sdk/build-tools/36.0.0" -AndroidJar "$sdk/platforms/android-36/android.jar" -Jdk $env:JAVA_HOME -OutputDirectory build/android
+      - name: Query OSV for known package coordinates
+        shell: pwsh
+        run: ./tools/Check-Dependencies.ps1

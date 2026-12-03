@@ -1,0 +1,14 @@
+<!doctype html><html lang="tr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=4">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'"><style>*{box-sizing:border-box}body{margin:0;background:#050B18;color:#f0f5fa;font:15px system-ui;height:100dvh;display:flex;flex-direction:column}header,footer{display:flex;gap:6px;padding:8px;align-items:center;flex-wrap:wrap;background:#0B1628}header span{flex:1}button,input,select{padding:7px;border-radius:7px;border:1px solid #214664;color:inherit;background:#11233B}#screen{flex:1;min-height:0;overflow:auto;position:relative}#surface{position:absolute;top:0;left:0}#txt{min-width:80px;flex:1}button[aria-pressed=true],button:active{background:#427264}html.light body{background:#edf5fc;color:#0b1628}html.light header,html.light footer{background:#dcebf7}html.light button,html.light input,html.light select{background:#fff;border-color:#54708c}html.light button[aria-pressed=true]{background:#acdfff}</style>
+<header><span id="status">PC doğrulanıyor…</span><button id="full">Tam ekran</button><button id="right" aria-pressed="false">Sağ tık</button><button id="pan" aria-pressed="false">Gezin</button><button id="refresh">Yenile</button><button id="end" style="background:#a51f33;color:white">Kes</button></header>
+<div id="screen"><div id="surface" style="height:100%;width:100%"></div></div><footer><input id="txt" placeholder="PC’ye yaz" autocomplete="off"><button id="send">Gönder</button><button id="enter">Enter</button><button id="back">⌫</button><button data-key="65535">Delete</button><button data-key="65289">Tab</button><button data-key="65307">Esc</button><button data-key="65361" aria-label="Sol">←</button><button data-key="65362" aria-label="Yukarı">↑</button><button data-key="65363" aria-label="Sağ">→</button><button data-key="65364" aria-label="Aşağı">↓</button><button data-mod="65507">Ctrl</button><button data-mod="65513">Alt</button><button data-mod="65505">Shift</button><button data-mod="65515">Win</button><button data-shortcut="99">Ctrl+C</button><button data-shortcut="118">Ctrl+V</button><button data-shortcut="122">Ctrl+Z</button><select id="quality"><option value="6">Dengeli</option><option value="3">Düşük trafik</option><option value="9">Yüksek kalite</option></select></footer>
+<script type="module" src="./desk-ui.js"></script></html>
+
+
+
+
+
+
+
+
+

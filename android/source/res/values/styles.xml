@@ -1,0 +1,9 @@
+<resources>
+ <color name="swotayle_background">#050B18</color>
+ <style name="SwotayleTheme" parent="android:style/Theme.Material.NoActionBar">
+  <item name="android:windowBackground">@color/swotayle_background</item>
+  <item name="android:colorAccent">#00D9FF</item>
+  <item name="android:statusBarColor">@color/swotayle_background</item>
+  <item name="android:navigationBarColor">@color/swotayle_background</item>
+ </style>
+</resources>
